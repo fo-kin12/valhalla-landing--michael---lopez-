@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valhalla · Auditoría de calidad y seguridad de software</title>
+  <meta name="description" content="Valhalla audita el código de pymes latinoamericanas: detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
+  <meta name="theme-color" content="#0D121C">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- tipografía Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+
+  <!-- Plus A: solo la hoja de estilos de Bootstrap 5.3.3 , antes de mis estilos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- 1. ENCABEZADO ============ -->
+  <header class="site-header" id="home">
+    <div class="wrapper site-header__inner">
+      <a class="site-logo" href="#home" aria-label="Valhalla, ir al inicio">Valhalla</a>
+
+      <!-- Menú móvil sin JavaScript. -->
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-controls="main-nav">
+      <label class="menu-button" for="menu-toggle">
+        <span class="menu-button__icon" aria-hidden="true"></span>
+        <span class="sr-only">Abrir o cerrar el menú de navegación</span>
+      </label>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="#home">Inicio</a></li>
+          <li><a class="main-nav__link" href="#about">Nosotros</a></li>
+          <li><a class="main-nav__link" href="#services">Servicios</a></li>
+          <li><a class="main-nav__link" href="#faq">Preguntas</a></li>
+          <li><a class="main-nav__link" href="#testimonials">Testimonios</a></li>
+          <li><a class="main-nav__link" href="#pricing">Precios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!--  2. HERO  -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrapper hero__inner">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__title-accent">Soluciones inteligentes para hacer crecer</span>
+          tu negocio en línea
+        </h1>
+        <p class="hero__text">
+          Auditamos tu código, detectamos riesgos antes de que lleguen a producción
+          y te ayudamos a lanzar software confiable.
+        </p>
+
+        <form class="subscribe-form hero__form" action="#home" method="get">
+          <label class="sr-only" for="hero-email">Correo electrónico</label>
+          <input class="subscribe-form__input" type="email" id="hero-email" name="email"
+                 placeholder="tucorreo@empresa.com" autocomplete="email" required
+                 aria-describedby="hero-email-error">
+          <button class="subscribe-form__button" type="submit">Suscribirme</button>
+          <p class="subscribe-form__error" id="hero-email-error">Escribe un correo válido, por ejemplo nombre@empresa.com</p>
+        </form>
+      </div>
+    </section>
+
+    <!--  3. NOSOTROS  -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrapper about__grid">
+        <div class="about__content">
+          <p class="section-tag">Nosotros</p>
+          <h2 class="section-title" id="about-title">El mejor lugar para auditar tu software</h2>
+          <p class="section-text">
+            Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades
+            y pasos concretos para corregir.
+          </p>
+          <a class="button-primary" href="#services">Conoce más <span aria-hidden="true">→</span></a>
+        </div>
+
+        <figure class="about__media">
+          <img class="about__image" src="assets/img/developer.svg"
+               alt="Ilustración de una persona programando frente a varios monitores con código"
+               width="560" height="440" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. CÓMO FUNCIONA -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="wrapper services__grid">
+        <div class="services__intro">
+          <p class="section-tag">Cómo funciona</p>
+          <h2 class="section-title" id="services-title">Acompañamos a equipos en toda Latinoamérica</h2>
+          <p class="section-text">
+            Startups, agencias y áreas de TI confían en nosotros para mantener su software
+            sano mientras crecen.
+          </p>
+        </div>
+
+        <ul class="service-list">
+          <li class="service-item">
+            <span class="service-item__icon" aria-hidden="true">
+              <!-- Ícono Lucide "activity" -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <div>
+              <h3 class="service-item__title">Publicación</h3>
+              <p class="service-item__text">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <span class="service-item__icon" aria-hidden="true">
+              <!-- Ícono Lucide "pie-chart" -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+            </span>
+            <div>
+              <h3 class="service-item__title">Analítica</h3>
+              <p class="service-item__text">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <span class="service-item__icon" aria-hidden="true">
+              <!-- Ícono Lucide "command" -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg>
+            </span>
+            <div>
+              <h3 class="service-item__title">Acompañamiento</h3>
+              <p class="service-item__text">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. PREGUNTAS FRECUENTES + BOLETÍN  -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="wrapper faq__grid">
+        <div class="faq__questions">
+          <h2 class="sr-only" id="faq-title">Preguntas frecuentes</h2>
+
+          <!-- Acordeón nativo con <details>/<summary>: accesible por teclado y sin JavaScript -->
+          <details class="faq-item">
+            <summary class="faq-item__question">¿Cómo me registro en el servicio?</summary>
+            <p class="faq-item__answer">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">¿Qué debo preparar antes de empezar?</summary>
+            <p class="faq-item__answer">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">¿Mi empresa necesita un equipo técnico propio?</summary>
+            <p class="faq-item__answer">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+          </details>
+        </div>
+
+        <aside class="newsletter" aria-labelledby="newsletter-title">
+          <h2 class="newsletter__title" id="newsletter-title">¿Cómo podemos ayudarte?</h2>
+          <p class="section-text">
+            Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+          </p>
+          <form class="subscribe-form" action="#faq" method="get">
+            <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+            <input class="subscribe-form__input" type="email" id="newsletter-email" name="email"
+                   placeholder="tucorreo@empresa.com" autocomplete="email" required
+                   aria-describedby="newsletter-email-error">
+            <button class="subscribe-form__button" type="submit">Suscribirme</button>
+            <p class="subscribe-form__error" id="newsletter-email-error">Escribe un correo válido, por ejemplo nombre@empresa.com</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!--  6. TESTIMONIOS  -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="wrapper">
+        <div class="testimonials__header">
+          <div>
+            <p class="section-tag">Testimonios</p>
+            <h2 class="section-title" id="testimonials-title">Lo que dicen nuestros clientes</h2>
+          </div>
+
+          <!-- Carrusel sin JavaScript: cada indicador es un enlace a la tarjeta (scroll-snap + :target) -->
+          <nav class="carousel-dots" aria-label="Elegir testimonio">
+            <a class="carousel-dots__link" href="#testimonial-1"><span aria-hidden="true">1</span><span class="sr-only">Testimonio de Amelia Ortiz</span></a>
+            <a class="carousel-dots__link" href="#testimonial-2"><span aria-hidden="true">2</span><span class="sr-only">Testimonio de Jacobo Restrepo</span></a>
+            <a class="carousel-dots__link" href="#testimonial-3"><span aria-hidden="true">3</span><span class="sr-only">Testimonio de Mariana Quintero</span></a>
+          </nav>
+        </div>
+
+        <ul class="testimonial-track">
+          <li class="testimonial-card" id="testimonial-1">
+            <figure class="testimonial-card__figure">
+              <figcaption class="testimonial-card__author">
+                <img class="testimonial-card__avatar" src="assets/img/avatar-amelia.svg" alt="" width="48" height="48" loading="lazy">
+                <span>
+                  <cite class="testimonial-card__name">Amelia Ortiz</cite>
+                  <span class="testimonial-card__role">Gerente general</span>
+                </span>
+              </figcaption>
+              <blockquote class="testimonial-card__quote">
+                <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+              </blockquote>
+            </figure>
+          </li>
+          <li class="testimonial-card" id="testimonial-2">
+            <figure class="testimonial-card__figure">
+              <figcaption class="testimonial-card__author">
+                <img class="testimonial-card__avatar" src="assets/img/avatar-jacobo.svg" alt="" width="48" height="48" loading="lazy">
+                <span>
+                  <cite class="testimonial-card__name">Jacobo Restrepo</cite>
+                  <span class="testimonial-card__role">CTO</span>
+                </span>
+              </figcaption>
+              <blockquote class="testimonial-card__quote">
+                <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+              </blockquote>
+            </figure>
+          </li>
+          <li class="testimonial-card" id="testimonial-3">
+            <figure class="testimonial-card__figure">
+              <figcaption class="testimonial-card__author">
+                <img class="testimonial-card__avatar" src="assets/img/avatar-mariana.svg" alt="" width="48" height="48" loading="lazy">
+                <span>
+                  <cite class="testimonial-card__name">Mariana Quintero</cite>
+                  <span class="testimonial-card__role">Líder de producto</span>
+                </span>
+              </figcaption>
+              <blockquote class="testimonial-card__quote">
+                <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+              </blockquote>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--  PLUS A · PRECIOS (Bootstrap 5.3, solo CSS)  -->
+    <section class="py-5" id="pricing" data-bs-theme="dark" aria-labelledby="pricing-title">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <p class="d-inline-block rounded-pill px-3 py-1 mb-3 small fw-semibold bg-primary text-black">Precios</p>
+          <h2 class="fw-bold mb-3" id="pricing-title">Planes a la medida de tu equipo</h2>
+          <p class="text-body-secondary mx-auto mb-0">Precios en dólares por repositorio al mes. Cancela cuando quieras.</p>
+        </div>
+
+        <ul class="row row-cols-1 row-cols-lg-3 g-4 list-unstyled mb-0">
+          <li class="col">
+            <article class="card h-100 p-2" aria-labelledby="plan-basic">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-semibold mb-3" id="plan-basic">Básico</h3>
+                <p class="mb-4"><span class="display-6 fw-bold">40 USD</span> <span class="text-body-secondary">/ repositorio al mes</span></p>
+                <ul class="list-group list-group-flush mb-4">
+                  <li class="list-group-item px-0">Auditoría trimestral del código</li>
+                  <li class="list-group-item px-0">Reporte de errores priorizado</li>
+                  <li class="list-group-item px-0">Soporte por correo</li>
+                </ul>
+                <a class="btn btn-lg rounded-pill fw-semibold mt-auto" href="#faq">Elegir Básico</a>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="card h-100 p-2 border-primary border-2" aria-labelledby="plan-pro">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h3 class="h5 fw-semibold mb-0" id="plan-pro">Pro</h3>
+                  <span class="badge rounded-pill bg-primary">Más popular</span>
+                </div>
+                <p class="mb-4"><span class="display-6 fw-bold">70 USD</span> <span class="text-body-secondary">/ repositorio al mes</span></p>
+                <ul class="list-group list-group-flush mb-4">
+                  <li class="list-group-item px-0">Auditoría mensual de código y seguridad</li>
+                  <li class="list-group-item px-0">Revisión de cada Pull Request crítico</li>
+                  <li class="list-group-item px-0">Auditor asignado por chat</li>
+                </ul>
+                <a class="btn btn-lg rounded-pill fw-semibold mt-auto" href="#faq">Elegir Pro</a>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="card h-100 p-2" aria-labelledby="plan-enterprise">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-semibold mb-3" id="plan-enterprise">Empresa</h3>
+                <p class="mb-4"><span class="display-6 fw-bold">110 USD</span> <span class="text-body-secondary">/ repositorio al mes</span></p>
+                <ul class="list-group list-group-flush mb-4">
+                  <li class="list-group-item px-0">Auditoría continua y pruebas de penetración</li>
+                  <li class="list-group-item px-0">Acuerdo de nivel de servicio (SLA)</li>
+                  <li class="list-group-item px-0">Capacitación para tu equipo</li>
+                </ul>
+                <a class="btn btn-lg rounded-pill fw-semibold mt-auto" href="#faq">Elegir Empresa</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!--  7.Pie de página  -->
+  <footer class="site-footer">
+    <div class="wrapper site-footer__inner">
+      <p class="site-footer__copy">&copy; 2026 Valhalla. Todos los derechos reservados.</p>
+      <nav aria-label="Navegación del pie de página">
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="#about">Nosotros</a></li>
+          <li><a class="site-footer__link" href="#services">Servicios</a></li>
+          <li><a class="site-footer__link" href="#testimonials">Testimonios</a></li>
+          <li><a class="site-footer__link" href="#home">Volver arriba <span aria-hidden="true">↑</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
